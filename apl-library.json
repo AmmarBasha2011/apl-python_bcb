@@ -1,20 +1,20 @@
 {
-  "name": "python_bcb",
-  "package": "python-bcb",
-  "version": "1.0.0",
-  "title": "مكتبة python_bcb — مكتبة bcb للغة APL للغة APL",
-  "description": "مكتبة bcb للغة APL. كلمات عربية للغة APL تلف حزمة bcb.",
-  "entry": "python_bcb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-bcb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_bcb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_bcb"
+ "name": "python_bcb",
+ "package": "python-bcb",
+ "version": "1.0.0",
+ "title": "مكتبة python_bcb للغة APL",
+ "description": "مكتبة bcb للغة APL. كلمات عربية للغة APL تلف حزمة bcb.",
+ "entry": "python_bcb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-bcb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_bcb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_bcb"
 }
